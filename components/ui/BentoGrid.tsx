@@ -4,7 +4,9 @@ import { cn } from "@/utils/cn";
 import { BackgroundGradientAnimation } from "./GradiantBg";
 import { GlobeDemo } from "./GridGlobe";
 import animationData from "@/data/confetti.json";
-import Lottie from "react-lottie";
+import dynamic from "next/dynamic";
+// lottie-web toca `document` al importarse: en Node 21+ (Vercel) rompe el prerender
+const Lottie = dynamic(() => import("react-lottie"), { ssr: false });
 import MagicButton from "./MagicButton";
 import { FaRegCopy } from "react-icons/fa6";
 
