@@ -14,8 +14,8 @@ export default function RecentProjects() {
   return (
     <div className="py-20" id="projects">
       <h1 className="heading">
-        Una selección de mis proyectos{" "}
-        <span className="text-purple">más recientes</span>
+        Casos de diseño{" "}
+        <span className="text-purple">recientes</span>
       </h1>
 
       {/* PROJECT CARDS */}
@@ -26,7 +26,7 @@ export default function RecentProjects() {
             className="lg:min-h-[32.5rem] h-[25rem] flex item-center justify-center sm:w-96 w-[80vw]"
           >
             {isClient && (
-              <PinContainer title={link} href={link}>
+              <PinContainer title="Agregar caso" href={link}>
                 <div className="relative flex items-center justify-center sm:w-96 w-[80vw] overflow-hidden h-[20vh] lg:h-[30vh] mb-10">
                   <div className="relative w-full h-full overflow-hidden lg:rounded-3xl bg-[#13162d]">
                     <img src="/bg.png" alt="bg-img" />
@@ -58,7 +58,7 @@ export default function RecentProjects() {
                   </div>
                   <div className="flex justify-center items-center">
                     <p className="flex lg:text-xl md:text-xs text-sm text-purple">
-                      Check live Site
+                      Ver caso
                     </p>
                     <CiLocationArrow1 className="ms-3" color="#CBACB" />
                   </div>

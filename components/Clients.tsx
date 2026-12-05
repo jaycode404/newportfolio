@@ -12,9 +12,9 @@ export default function Clients() {
   return (
     <div className="py-20" id="testimonials">
       <h1 className="heading">
-        Palabras de{" "}
+        Lo que dicen{" "}
         <span className="bg-gradient-to-r from-orange-500 to-yellow-500 text-transparent bg-clip-text">
-          clientes satisfechos
+          mis clientes
         </span>
       </h1>
 

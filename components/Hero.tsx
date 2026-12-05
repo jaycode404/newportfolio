@@ -27,17 +27,17 @@ export default function Hero() {
 
       <div className="flex justify-center relative my-20 z-10">
         <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex-col items-center justify-center text-center">
-          <h2 className="uppercase text-center">Más allá de una página</h2>
+          <h2 className="uppercase text-center">Diseño UI/UX freelance</h2>
           <TextGenerateEffect
             className="text-center text-[40px] md:text-5xl lg:text-6xl"
-            words="Trayendo ideas a la Web para mejorar tu Negocio"
+            words="Interfaces claras que convierten visitantes en clientes"
           />
           <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-6xl">
-            Hey, aquí Jcode
+            Hola, soy Nova: diseño apps y sitios web
           </p>
           <a href="#projects">
             <MagicButton
-              title="Catalogo"
+              title="Ver proyectos"
               icon={<FaLocationArrow />}
               position="right"
             />

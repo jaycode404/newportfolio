@@ -6,9 +6,9 @@ export default function Expierence() {
   return (
     <div className="py-20" id="projects">
       <h1 className="heading">
-        Mi{" "}
+        Mis{" "}
         <span className="bg-gradient-to-r from-green-500 via-blue-500 to-pink-500 text-transparent bg-clip-text">
-          experiencia
+          servicios
         </span>
       </h1>
 

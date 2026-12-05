@@ -14,15 +14,15 @@ export default function Footer() {
       </div>
       <div className="flex flex-col items-center">
         <h1 className="heading lg:max-w-[45vw]">
-          Listo para traer tu proyecto a{" "}
+          ¿Listo para llevar tu producto{" "}
           <span className="bg-gradient-to-r from-orange-500 to-yellow-500 text-transparent bg-clip-text">
             al siguiente nivel?
           </span>{" "}
         </h1>
         <p className="text-white-200 md:mt-10 my-5 text-center">
-          Contáctame! Traigamos tu idea a la Web
+          Escríbeme y diseñemos tu próxima interfaz
         </p>
-        <a href="mailto:jaycode404@gmail.com">
+        <a href="mailto:hola@novaui.studio">
           <MagicButton
             title="Contactar"
             icon={<CiLocationArrow1 />}
@@ -31,7 +31,7 @@ export default function Footer() {
         </a>
       </div>
       <div className="flex mt-16 md:flex-row flex-col justify-between items-center">
-        <p className="md:text-base text-sm md:font-normal font-light">JCODE 2024</p>
+        <p className="md:text-base text-sm md:font-normal font-light">Nova UI Studio · 2026</p>
         <div className="flex items-center md:gap-3 gap-6">
             {socialMedia.map(profile => (
                 <a href={profile.link} target="_blank" key={profile.id} className="w-10 h-10 mt-4 cursor-pointer flex justify-center items-center backdrop-filter backdrop-blur-lg saturate-180 bg-opacity-75 bg-black-200 rounded-lg border border-black-300">

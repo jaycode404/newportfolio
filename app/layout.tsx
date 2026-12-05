@@ -14,8 +14,11 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "JCODE",
-  description: "My portfolio",
+  title: "Nova UI Studio — Diseño UI/UX",
+  description: "Diseño de interfaces para apps y sitios web",
+  icons: {
+    icon: ['/cloud.png']
+  }
 };
 
 export default function RootLayout({

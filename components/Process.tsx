@@ -15,13 +15,13 @@ const Process = () => {
         </span>
       </h1>
       <div className="my-20 flex flex-col lg:flex-row items-center justify-center  gap-4">
-        <Card title="Planeacion" icon={<AceternityIcon order="Fase 1" /> } description='Analizar los requerimientos del cliente'>
+        <Card title="Descubrimiento" icon={<AceternityIcon order="Fase 1" /> } description='Entender a tus usuarios, tus metas y la competencia'>
           <CanvasRevealEffect
             animationSpeed={5.1}
             containerClassName="bg-emerald-900"
           />
         </Card>
-        <Card title="Construcción" icon={<AceternityIcon order="Fase 2" />} description='Traer a la realidad la idea'>
+        <Card title="Diseño" icon={<AceternityIcon order="Fase 2" />} description='Wireframes, UI final y prototipo navegable en Figma'>
           <CanvasRevealEffect
             animationSpeed={3}
             containerClassName="bg-black"
@@ -34,7 +34,7 @@ const Process = () => {
           {/* Radial gradient for the cute fade */}
           <div className="absolute inset-0 [mask-image:radial-gradient(400px_at_center,white,transparent)] bg-black/50 dark:bg-black/90" />
         </Card>
-        <Card title="Entrega!" icon={<AceternityIcon order="Fase 3" />} description='Traer al mundo Web nuestro proyecto'>
+        <Card title="Entrega" icon={<AceternityIcon order="Fase 3" />} description='Handoff a desarrollo con specs y design system'>
           <CanvasRevealEffect
             animationSpeed={3}
             containerClassName="bg-sky-600"

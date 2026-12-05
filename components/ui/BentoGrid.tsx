@@ -51,7 +51,7 @@ export const BentoGridItem = ({
 }) => {
   const [copied, setCopied] = useState(false);
   const handleCopy = () => {
-    navigator.clipboard.writeText("jaycode404@gmail.com");
+    navigator.clipboard.writeText("hola@novaui.studio");
     console.log("copiado");
     setCopied(true)
   };
@@ -112,7 +112,7 @@ export const BentoGridItem = ({
           {id === 3 && (
             <div className="flex gap-1 lg:gap-5 w-fit absolute -right-3 lg:-right-2">
               <div className="flex flex-col gap-3 lg:gap-8">
-                {["React.js", "Next.js", "JavaScript"].map((item) => (
+                {["Figma", "FigJam", "Framer"].map((item) => (
                   <span
                     key={item}
                     className="p-2 lg:py-3 lg:px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
@@ -124,7 +124,7 @@ export const BentoGridItem = ({
               </div>
               <div className="flex flex-col gap-3 lg:gap-8">
                 <span className="py-4 px-3 rounded-lg text-center bg-[#10132E]"></span>
-                {["HTML", "CSS", "MySQL"].map((item) => (
+                {["Wireframes", "Prototipos", "UI Kits"].map((item) => (
                   <span
                     key={item}
                     className="py-2 lg:py-3 lg:px-3 text-xs lg:text-base opacity-50 lg:opacity-100 rounded-lg text-center bg-[#10132E]"
@@ -151,7 +151,7 @@ export const BentoGridItem = ({
                 />
               </div>
               <MagicButton
-                title={copied ? "Email Copied" : "Copiar Email"}
+                title={copied ? "¡Email copiado!" : "Copiar Email"}
                 position="left"
                 icon={<FaRegCopy />}
                 otherClases="!bg-[#161a131]"
